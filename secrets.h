@@ -1,0 +1,2 @@
+#define SECRET_SSID "f6a282a7-5469-49a9-b387-45499d0ed8af";
+#define SECRET_OPTIONAL_PASS "zpkObUyFdAe4krXCei2D6cMI2"
